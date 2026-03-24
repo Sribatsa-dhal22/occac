@@ -1,0 +1,80 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: rgb(219, 217, 217);
+   
+}
+
+/* .container{
+    height: 600px;
+    width: 400px;
+    background-color: bisque;
+    ;
+} */
+.chintu{
+    height: 500px;
+    width: 340px;
+    background-color: rgb(255, 255, 255);
+    justify-content: center;
+    align-items: center;
+    padding-left: 10px;
+    padding-top: 10px;
+    border-radius: 10px;
+}
+h2{
+  
+   font-style: italic;
+    font-size: 22px;
+}
+span{
+    color: red;
+}
+/* .container{
+    height: 500px;
+    width: 350px;
+
+} */
+
+input{
+    font-size: 25px;
+    padding: 10px;
+    text-align: right;
+    margin-bottom: 15px;
+    border: none;
+    /* background-color: transparent; */
+    /* border: 1px solid rgb(34, 231, 245); */
+    border-radius: 7px;
+    /* color: chartreuse; */
+}
+
+.display{
+    background-color:rgb(224, 227, 228)
+}
+/* input:hover{
+    background-color: rgb(84, 84, 84);
+} */
+.button{
+    width: 80px;
+    height: 70px;
+    position: relative;
+    font-weight: bold;
+    font-size: 25px;
+    text-align: center;
+    cursor: pointer;
+    /* background-color: transparent; */
+}
+.hello{
+    width: 165px;
+    height: 70px;
+    text-align: center;
+    background-color: blueviolet;
+    /* background-color: transparent; */
+}

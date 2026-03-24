@@ -1,0 +1,29 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.slider figure:nth-child(1) {
+    background-image: url(bird1.jpg);
+    animation-delay: 0s;
+}
+
+.slider figure:nth-child(2) {
+    background-image: url(bird2.webp);
+    animation-delay: -4s;
+}
+
+.slider figure:nth-child(3) {
+    background-image: url(bird3.jpg);
+    animation-delay: -8s;
+}
+.slider figure:nth-child(4) {
+    background-image: url(bird5.jpg);
+    animation-delay: -12s;
+}
+
+h1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
